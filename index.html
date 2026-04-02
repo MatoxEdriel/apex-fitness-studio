@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | APEX Fitness Studio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <h1>
+          <span class="logo-apex">APEX</span>
+          <span class="logo-studio">FITNESS STUDIO</span>
+        </h1>
+      </div>
+      <button class="hamburger" id="hamburger-menu" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav>
+        <ul id="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/gallery.html">Plans</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/community.html">Community</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero kinetic-hero">
+        <div class="hero-content">
+          <h2 class="giant-text">LIMITS<br />ARE<br />FICTION</h2>
+          <p class="hero-subtitle">
+            High-precision training for those who demand peak performance. No
+            excuses, only kinetic evolution.
+          </p>
+          <button
+            class="btn btn-large"
+            onclick="window.location.href='/gallery.html'"
+          >
+            START YOUR EVOLUTION
+          </button>
+        </div>
+      </section>
+
+      <section class="promo-section">
+        <div class="grid-container">
+          <div class="card promo-card">
+            <i class="fa-solid fa-dumbbell"></i>
+            <h3 class="uppercase-title">Founder Pass</h3>
+            <p>
+              Secure a lifetime low rate. Full access to facilities included for
+              the first 50 members.
+            </p>
+            <div class="price-tag">$89/MONTH</div>
+          </div>
+
+          <div class="card promo-card">
+            <i class="fa-solid fa-fire"></i>
+            <h3 class="uppercase-title">21-Day Challenge</h3>
+            <p>
+              Intensive conditioning designed to reset your metabolism and break
+              plateaus.
+            </p>
+            <div class="price-tag">$149 Total</div>
+          </div>
+
+          <div class="card promo-card">
+            <i class="fa-solid fa-users"></i>
+            <h3 class="uppercase-title">Squad Plan</h3>
+            <p>
+              Train with your circle. Bring two friends and everyone gets a 25%
+              monthly discount.
+            </p>
+            <div class="price-tag">Save 25%</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="disciplines-section">
+        <h2 class="section-title">DISCIPLINES</h2>
+        <div class="grid-container">
+          <div class="discipline-card">
+            <div class="discipline-overlay">
+              <h3>Crossfit</h3>
+              <p>Advanced Intensity • 60 MIN</p>
+            </div>
+          </div>
+          <div class="discipline-card">
+            <div class="discipline-overlay">
+              <h3>Strength</h3>
+              <p>Power Focus • 75 MIN</p>
+            </div>
+          </div>
+          <div class="discipline-card">
+            <div class="discipline-overlay">
+              <h3>Kinetic Flow</h3>
+              <p>Recovery and Mobility • 50 MIN</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="subscribe-section">
+        <div class="subscribe-container">
+          <h3>Join our Newsletter</h3>
+          <p>Receive weekly workouts and tips directly in your inbox.</p>
+          <form id="subscribe-form">
+            <label for="sub-email">Email Address:</label>
+            <input
+              type="email"
+              id="sub-email"
+              placeholder="you@email.com"
+              required
+            />
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 APEX Fitness Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

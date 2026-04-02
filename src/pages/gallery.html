@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plans | APEX Fitness Studio</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <a href="/index.html" class="logo-link">
+          <span class="logo-apex">APEX</span>
+          <span class="logo-studio">FITNESS STUDIO</span>
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger-menu" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav>
+        <ul id="nav-list">
+          <li><a href="/">Home</a></li>
+          <li>
+            <a href="/gallery.html" class="nav-active">Plans</a>
+          </li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/community.html">Community</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="plans-main">
+      <!-- PAGE HEADER -->
+      <div class="plans-header">
+        <div>
+          <h1 class="giant-heading">
+            FORGE YOUR <br /><span class="text-accent">LEGACY</span>
+          </h1>
+          <p class="about-description">
+            Select a membership plan precisely designed for elite performance.
+          </p>
+        </div>
+        <button id="view-cart-btn" class="btn-view-cart" aria-label="View cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>View Cart</span>
+          <span id="cart-badge" class="cart-badge hidden">0</span>
+        </button>
+      </div>
+
+      <!-- PLANS GRID -->
+      <section class="plans-grid" aria-label="Membership plans">
+        <div class="plan-card">
+          <div class="plan-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop"
+              alt="Apex Prime — main gym floor access"
+              class="plan-image"
+            />
+            <div class="plan-overlay" aria-hidden="true"></div>
+            <div class="plan-badge badge-popular">MOST POPULAR</div>
+          </div>
+          <div class="plan-content">
+            <h3 class="plan-title">APEX PRIME</h3>
+            <p class="plan-desc">
+              Unlimited access to the main floor, Olympic lifting platforms, and
+              cardio zone.
+            </p>
+            <div class="plan-bottom">
+              <span class="plan-price">
+                $89.00<span class="price-period">/MONTH</span>
+              </span>
+              <button
+                class="btn-neon add-to-cart"
+                data-plan="Apex Prime"
+                data-price="89.00"
+              >
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop"
+              alt="Kinetic Pro — group classes and locker service"
+              class="plan-image"
+            />
+            <div class="plan-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="plan-content">
+            <h3 class="plan-title">KINETIC PRO</h3>
+            <p class="plan-desc">
+              Includes Apex Prime benefits plus 4 high-intensity group classes
+              per month and locker service.
+            </p>
+            <div class="plan-bottom">
+              <span class="plan-price">
+                $129.00<span class="price-period">/MONTH</span>
+              </span>
+              <button
+                class="btn-neon add-to-cart"
+                data-plan="Kinetic Pro"
+                data-price="129.00"
+              >
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop"
+              alt="Elite Recovery — sauna and cold immersion"
+              class="plan-image"
+            />
+            <div class="plan-overlay" aria-hidden="true"></div>
+            <div class="plan-badge badge-elite">ELITE LEVEL</div>
+          </div>
+          <div class="plan-content">
+            <h3 class="plan-title">ELITE RECOVERY</h3>
+            <p class="plan-desc">
+              Unlimited access to sauna, cold immersion, and compression
+              therapy. Perfect for recovery days.
+            </p>
+            <div class="plan-bottom">
+              <span class="plan-price">
+                $75.00<span class="price-period">/MONTH</span>
+              </span>
+              <button
+                class="btn-neon add-to-cart"
+                data-plan="Elite Recovery"
+                data-price="75.00"
+              >
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&w=800&auto=format&fit=crop"
+              alt="Bio-Tracker — wearable and metabolic scans"
+              class="plan-image"
+            />
+            <div class="plan-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="plan-content">
+            <h3 class="plan-title">BIO-TRACKER</h3>
+            <p class="plan-desc">
+              Wearable integration and monthly metabolic health scans with a
+              specialist.
+            </p>
+            <div class="plan-bottom">
+              <span class="plan-price">
+                $149.00<span class="price-period">/MONTH</span>
+              </span>
+              <button
+                class="btn-neon add-to-cart"
+                data-plan="Bio-Tracker"
+                data-price="149.00"
+              >
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=800&auto=format&fit=crop"
+              alt="Hybrid Athlete — strength and combat sports"
+              class="plan-image"
+            />
+            <div class="plan-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="plan-content">
+            <h3 class="plan-title">HYBRID ATHLETE</h3>
+            <p class="plan-desc">
+              Combination of strength and combat sports. Full access to all
+              martial classes.
+            </p>
+            <div class="plan-bottom">
+              <span class="plan-price">
+                $199.00<span class="price-period">/MONTH</span>
+              </span>
+              <button
+                class="btn-neon add-to-cart"
+                data-plan="Hybrid Athlete"
+                data-price="199.00"
+              >
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1536922246289-88c42f957773?q=80&w=800&auto=format&fit=crop"
+              alt="Apex Ultimate — full access with private training"
+              class="plan-image"
+            />
+            <div class="plan-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="plan-content">
+            <h3 class="plan-title">APEX ULTIMATE</h3>
+            <p class="plan-desc">
+              The ultimate studio experience. Full access, private training, and
+              nutrition plan.
+            </p>
+            <div class="plan-bottom">
+              <span class="plan-price">
+                $299.00<span class="price-period">/MONTH</span>
+              </span>
+              <button
+                class="btn-neon add-to-cart"
+                data-plan="Apex Ultimate"
+                data-price="299.00"
+              >
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CART DRAWER -->
+      <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping cart">
+        <div class="cart-drawer-header">
+          <h2 class="cart-drawer-title">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            YOUR SELECTION
+          </h2>
+          <button
+            id="close-cart-icon"
+            class="close-btn"
+            aria-label="Close cart"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <ul id="cart-items" class="premium-cart-list" aria-live="polite"></ul>
+
+        <div class="cart-drawer-footer">
+          <div class="total-row">
+            <span>Total Today</span>
+            <span class="total-price" id="cart-total">$0.00</span>
+          </div>
+          <button id="process-order" class="btn-neon w-full">
+            <i class="fa-solid fa-lock" aria-hidden="true"></i> Secure Payment
+          </button>
+          <button id="clear-cart" class="btn-text w-full mt-2">
+            Clear Cart
+          </button>
+        </div>
+      </aside>
+
+      <!-- OVERLAY -->
+      <div id="cart-overlay" class="cart-overlay" aria-hidden="true"></div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-newsletter">
+          <label for="footer-email" class="footer-label"
+            >Sign up for our Newsletter</label
+          >
+          <div class="footer-newsletter-row">
+            <input
+              type="email"
+              id="footer-email"
+              class="footer-input"
+              placeholder="Your email"
+              aria-label="Email for newsletter"
+            />
+            <button id="subscribe-btn" class="btn-neon">Subscribe</button>
+          </div>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a href="#" aria-label="Instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="X / Twitter"
+            ><i class="fa-brands fa-x-twitter"></i
+          ></a>
+          <a href="#" aria-label="YouTube"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="/">Home</a>
+          <a href="/gallery.html">Plans</a>
+          <a href="/about.html">About Us</a>
+          <a href="/community.html">Community</a>
+        </nav>
+        <p class="footer-copy">
+          © 2026 APEX Fitness Studio. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

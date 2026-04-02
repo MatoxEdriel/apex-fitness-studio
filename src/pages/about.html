@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | APEX Fitness Studio</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <h1>
+          <span class="logo-apex">APEX</span>
+          <span class="logo-studio">FITNESS STUDIO</span>
+        </h1>
+      </div>
+      <button class="hamburger" id="hamburger-menu" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav>
+        <ul id="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/gallery.html">Plans</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/community.html">Community</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="about-main">
+      <section class="about-hero">
+        <div class="about-text-content">
+          <span class="kinetic-bg-text">LEGACY</span>
+          <div class="relative-z10">
+            <h1 class="giant-heading">
+              RAISING THE <br /><span class="text-accent">STANDARD.</span>
+            </h1>
+            <p class="about-description">
+              Founded in 2018, APEX Fitness Studio was born from a singular
+              vision: eliminate the noise of commercial fitness and return to
+              high-performance precision. We don’t just provide equipment; we
+              provide the architectural blueprint for your evolution.
+            </p>
+          </div>
+        </div>
+        <div class="about-image-wrapper">
+          <div class="image-offset-bg"></div>
+          <img
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop"
+            alt="Gym Interior"
+            class="brutalist-image"
+          />
+        </div>
+      </section>
+
+      <section class="schedule-section">
+        <div class="section-header-flex">
+          <div>
+            <span class="overline-text">Operating Hours</span>
+            <h2 class="section-title">WEEKLY SCHEDULE</h2>
+          </div>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="brutalist-table">
+            <thead>
+              <tr>
+                <th>TIME</th>
+                <th>MON-TUE</th>
+                <th>WED-THU</th>
+                <th>FRI</th>
+                <th>SAT-SUN</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="time-col">05:00 - 09:00</td>
+                <td>
+                  <span class="class-type">Hypertrophy</span>APEX STRENGTH
+                </td>
+                <td><span class="class-type">Conditioning</span>VELOCITY X</td>
+                <td><span class="class-type">Power</span>PEAK STRENGTH</td>
+                <td class="open-floor">OPEN FLOOR</td>
+              </tr>
+              <tr>
+                <td class="time-col">09:00 - 16:00</td>
+                <td class="open-floor">PERSONAL TRAINING</td>
+                <td class="open-floor">PERSONAL TRAINING</td>
+                <td class="open-floor">PERSONAL TRAINING</td>
+                <td><span class="class-type">Endurance</span>RECOVERY FLOW</td>
+              </tr>
+              <tr>
+                <td class="time-col">16:00 - 21:00</td>
+                <td><span class="class-type">Hybrid</span>CORE</td>
+                <td><span class="class-type">Metcon</span>BLITZ CIRCUIT</td>
+                <td><span class="class-type">Combat</span>IMPACT FORCE</td>
+                <td class="closed-floor">CLOSED</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2 class="giant-heading">INITIATE <br />CONTACT</h2>
+            <p class="about-description">
+              Ready to integrate? Leave your details below and an APEX
+              performance leader will contact you within 24 hours.
+            </p>
+
+            <div class="contact-details">
+              <p>
+                <i class="fa-solid fa-location-dot text-accent"></i> 742
+                Industrial Ave, Neo Tokyo
+              </p>
+              <p>
+                <i class="fa-solid fa-envelope text-accent"></i>
+                deploy@apexstudio.io
+              </p>
+            </div>
+          </div>
+
+          <form id="contact-form" class="brutalist-form">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                placeholder="COMMANDER SHEPARD"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input
+                type="email"
+                id="contact-email"
+                placeholder="USER@NETWORK.COM"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Transmission</label>
+              <textarea
+                id="contact-message"
+                rows="4"
+                placeholder="DESCRIBE YOUR GOALS..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-brutalist">
+              SEND TRANSMISSION
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 APEX Fitness Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
